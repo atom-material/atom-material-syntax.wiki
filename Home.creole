@@ -1,0 +1,5 @@
+Welcome to the atom-material-syntax wiki!
+ = input("35.0::")
+xr = input("2.75:")
+xp float(xh) * float
+print("pay:",xp)
